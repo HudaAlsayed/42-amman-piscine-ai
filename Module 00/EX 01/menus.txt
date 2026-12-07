@@ -1,0 +1,87 @@
+FOOD SPOTTED IN THE FRIDGE
+
+- Eggs
+- Skyr and yogurt
+- Cream cheese
+- Sliced cheese
+- Strawberries
+- Grapes
+- Apples
+- Oranges
+- Lettuce and leafy greens
+- Cherry tomatoes
+- Carrots and shredded carrots
+- Red and green bell peppers
+- Packaged sliced meat
+- Milk
+- Almond milk
+- Orange juice
+- Ketchup
+- Mustard
+- Mayonnaise
+- Pickles
+- Various sauces and spreads
+
+
+DINNERS FOR THE NEXT 5 DAYS
+
+| Day   | Dish | People | Fridge items used | Preparation time |
+|-------|------|--------|-------------------|------------------|
+| Day 1 | Chicken shawarma wraps with fresh salad | 4 | Lettuce, cherry tomatoes, yogurt | 30 min |
+| Day 2 | Beef kofta with rice and fresh salad | 4 | Lettuce, cherry tomatoes, carrots, yogurt | 30 min |
+| Day 3 | Creamy chicken and tomato pasta with salad | 5 | Cherry tomatoes, cream cheese, lettuce | 25 min |
+| Day 4 | Cheese and vegetable quesadillas | 4 | Sliced cheese, bell peppers, tomatoes | 20 min |
+| Day 5 | Vegetable and egg fried rice | 4 | Eggs, carrots, bell peppers | 25 min |
+
+
+SHOPPING LIST
+
+Aisle: Meat
+
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Chicken breast (1.5 kg) | 6.00 |
+| Minced beef (500 g) | 3.50 |
+
+Aisle: Bakery
+
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Arabic bread or shawarma wraps | 1.50 |
+
+Aisle: Dry goods
+
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Pasta (1 kg) | 1.20 |
+| Rice (1 kg) | 1.50 |
+| Tortilla wraps (2 packs) | 2.00 |
+
+Aisle: Vegetables
+
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Onions (1 kg) | 0.80 |
+| Garlic | 0.25 |
+
+Aisle: Canned goods
+
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Chopped tomatoes (2 cans) | 1.40 |
+| Sweet corn (1 can) | 0.65 |
+
+Aisle: Frozen foods
+
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Frozen peas (500 g) | 1.25 |
+
+Aisle: Condiments
+
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Soy sauce | 1.25 |
+| Kofta spices | 0.75 |
+
+Total: 22.05 JOD

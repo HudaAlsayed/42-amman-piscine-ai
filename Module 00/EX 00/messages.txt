@@ -1,0 +1,25 @@
+-Message 1 
+Tool used: Chatgpt
+Orginal Prompt:write me an email for my boss
+Result: Of course! What is the email about, and what would you like to communicate to your boss?
+I'll make it professional, polite, and natural without sounding overly formal.
+# It asked what the email was about and offered to make it professional, polite and not too formal.
+Improved Prompt:I'm a project manager at Lumio, a 40-person company that manufactures lamps and light fittings. Our company is relocating its headquarters from Light City to Magrathea in five weeks, and I have decided to relocate with my family. Write a professional and polite email to my manager, Marek, asking for clarification about the relocation. I would like to know the exact moving date, what employees need to prepare, which relocation expenses the company will cover, and whether any support will be provided for employees and their families. Keep the email concise, clear, and natural.
+Result:It generated a professional email addressed to Marek, asking about the relocation date, employee preparations, covered expenses, and support for employees and their families.
+What made the difference: Providing it with background info, the purpose of this email and specific questions made a huge difference and resulted in a personalized email instead of asking for clarification.
+------------------------------------------------------------------------------------------------------
+- Message 2
+-Tool used: Chatgpt
+-Original Prompt: dinner idea
+-Result:It suggested several options such as creamy chicken pasta, chicken quesadillas, chicken rice bowls, loaded baked potatoes, burgers, and creamy tomato pasta with a photo of each dish. It also asked about my preferred cooking style, main ingredients, and cuisine
+-Improved Prompt: I'm a parent of two children aged 9 and 6, and I live with my partner. We're currently preparing to move house in five weeks, so I need a quick and affordable dinner idea for my family of four. Suggest a simple, family-friendly meal that takes no more than 30 minutes to prepare, uses easily available ingredients, and doesn't require much cleanup. Include the ingredients and step-by-step preparation instructions.
+-Result:recommended a one-pan cheesy chicken and vegetable rice meal for a family of four. It provided the ingredients, preparation and cooking times, step-by-step instructions, and explained how the meal is affordable, child-friendly, and convenient during the house move.
+-What made the difference:Adding how many members of the family there are, the ages of the children,mentioning that the family is moving and cooking preferences helped in providing a tailored, practical meal suggestion.
+-------------------------------------------------------------------------------------------------
+-Message 3
+-Tool used: Chatgpt
+-Original Prompt: explain pensions
+-Result:provided a detailed explanation of pensions, covering how contributions work, the different pension types, and Jordan's Social Security system. It also included practical examples and comparisons between pensions, salaries, and savings.
+-Improved Prompt: I'm a project manager at Lumio, a 40-person company that manufactures lamps and light fittings. Our headquarters is relocating from Light City to Magrathea in five weeks. I'm reviewing the employee relocation arrangements and want to understand how pensions may be affected. Explain pensions in simple, clear language, focusing on what happens to employees' pension contributions when they relocate to another city or country, whether their existing contributions are affected, and what questions I should ask HR. Use practical examples and distinguish between general pension principles and any rules specific to our fictional setting.
+-Result: The AI explained how employee pensions may be affected by Lumio's relocation. It compared moving within the same country with moving internationally, discussed existing and future contributions, and provided practical questions for HR to clarify before the move.
+-What made the difference: Adding the company background, relocation details, timeline, specific pension concerns, and the need to distinguish general principles from fictional rules helped the AI produce a more focused and useful explanation.
